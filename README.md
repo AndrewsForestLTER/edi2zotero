@@ -1,5 +1,6 @@
 # edi2zotero
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25342964.svg)](https://doi.org/10.5281/zenodo.25342964)
 [![Tests](https://github.com/AndrewsForestLTER/edi2zotero/actions/workflows/tests.yml/badge.svg)](https://github.com/AndrewsForestLTER/edi2zotero/actions/workflows/tests.yml)
 
 `edi2zotero` keeps your site's data packages from the
@@ -173,8 +174,14 @@ Zotero key.
 
 ## Citation
 
-If you use edi2zotero, please cite it. See [CITATION.cff](CITATION.cff), or
-use "Cite this repository" on GitHub.
+If you use edi2zotero, please cite it:
+
+> Kennedy, A. edi2zotero: keep a site's EDI data packages in Zotero as
+> Dataset items. Zenodo. https://doi.org/10.5281/zenodo.25342964
+
+That DOI always resolves to the latest version. Each release also has its
+own DOI (v1.0.0: 10.5281/zenodo.25342965). See [CITATION.cff](CITATION.cff),
+or use "Cite this repository" on GitHub.
 
 edi2zotero was first developed as part of
 [db2bibtex](https://github.com/AndrewsForestLTER/db2bibtex) (v1.4.0).

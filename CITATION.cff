@@ -6,6 +6,14 @@ version: 1.0.0
 date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/AndrewsForestLTER/edi2zotero"
+doi: 10.5281/zenodo.25342964
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25342964
+    description: "Concept DOI — always resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.25342965
+    description: "Version DOI for v1.0.0"
 authors:
   - family-names: Kennedy
     given-names: Adam
