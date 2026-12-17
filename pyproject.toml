@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edi2zotero"
+version = "1.0.0"
+description = "Keep a site's Environmental Data Initiative (EDI) data packages in Zotero as Dataset items, one per package on its newest revision"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Adam Kennedy" }]
+requires-python = ">=3.9"
+dependencies = ["pyzotero>=1.5", "requests>=2.31", "openpyxl>=3.1"]
+keywords = ["EDI", "Zotero", "DataCite", "datasets", "LTER", "data citation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+edi2zotero = "edi2zotero.cli:main"
+
+[project.urls]
+Repository = "https://github.com/AndrewsForestLTER/edi2zotero"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

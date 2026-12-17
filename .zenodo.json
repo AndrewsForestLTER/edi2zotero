@@ -1,0 +1,20 @@
+{
+  "title": "edi2zotero: keep a site's EDI data packages in Zotero as Dataset items",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kennedy, Adam",
+      "affiliation": "H.J. Andrews Experimental Forest LTER, Oregon State University",
+      "orcid": "0000-0002-0491-8412"
+    }
+  ],
+  "keywords": ["EDI", "Environmental Data Initiative", "Zotero", "DataCite", "datasets", "data citation", "LTER", "data management"],
+  "access_right": "open",
+  "grants": [{ "id": "10.13039/100000001::2025755" }],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.22800301", "relation": "isDerivedFrom", "resource_type": "software" }
+  ],
+  "description": "edi2zotero harvests a site's Environmental Data Initiative (EDI) data package citations from DataCite and keeps them in a Zotero library as Dataset items, one per package, always on the package's newest revision. It works for any EDI scope (for example an LTER site's knb-lter-xxx). Each item is tagged with its package ID, so a new EDI revision updates the same item. EDI is authoritative for the fields it supplies; tags, collections, notes and attachments people add are kept, and nothing is ever deleted. Every run is a dry run unless --live is given, and writes an .xlsx audit. Each run also checks the harvest against EDI's public package list. Originally developed as part of db2bibtex.",
+  "notes": "This material is based upon work supported by the H.J. Andrews Experimental Forest and Long Term Ecological Research (LTER) program under the NSF grant LTER8 DEB-2025755."
+}

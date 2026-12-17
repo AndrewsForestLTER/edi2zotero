@@ -1,0 +1,24 @@
+; edi2zotero settings. Copy to config.ini and fill in. config.ini is
+; gitignored: it holds your Zotero API key.
+
+[Zotero]
+; From https://www.zotero.org/groups/ (the number in a group's URL) or, for
+; a personal library, your userID at https://www.zotero.org/settings/keys
+library_id = your_zotero_library_id_here
+library_type = group_or_user
+; Create one at https://www.zotero.org/settings/keys with write access
+; to the library.
+api_key = your_zotero_api_key_here
+
+[EDI]
+; Your site's EDI scope: the part of a package ID before the number,
+; e.g. knb-lter-and for knb-lter-and.12197.3.
+; scope = knb-lter-xxx
+
+; By default EDI Datasets go into the main library. Uncomment to also keep
+; them all in one top-level collection (created on the first live run):
+; collection_name = EDI Data Packages
+
+; If another tool manages some items and marks each with a child note,
+; never touch an item whose note starts with this text:
+; protect_note_prefix = Source DB

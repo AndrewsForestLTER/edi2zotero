@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "edi2zotero: keep a site's EDI data packages in Zotero as Dataset items"
+type: software
+version: 1.0.0
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/AndrewsForestLTER/edi2zotero"
+authors:
+  - family-names: Kennedy
+    given-names: Adam
+    orcid: "https://orcid.org/0000-0002-0491-8412"
+    affiliation: "H.J. Andrews Experimental Forest LTER, Oregon State University"
+abstract: >
+  edi2zotero harvests a site's Environmental Data Initiative (EDI) data
+  package citations from DataCite and keeps them in a Zotero library as
+  Dataset items, one per package, always on the package's newest
+  revision. It works for any EDI scope. Each item is tagged with its
+  package ID, so a new revision updates the same item. EDI is
+  authoritative for the fields it supplies; tags, collections, notes and
+  attachments people add are kept, and nothing is ever deleted. Every run
+  is a dry run unless --live is given, and writes an .xlsx audit. This
+  material is based upon work supported by the H.J. Andrews Experimental
+  Forest and Long Term Ecological Research (LTER) program under the NSF
+  grant LTER8 DEB-2025755.
+keywords:
+  - EDI
+  - Environmental Data Initiative
+  - Zotero
+  - DataCite
+  - datasets
+  - data citation
+  - LTER
+references:
+  - type: software
+    title: "db2bibtex: export HJA/LTER publications from SQL Server to BibTeX or RIS for Zotero"
+    authors:
+      - family-names: Kennedy
+        given-names: Adam
+    doi: 10.5281/zenodo.22800301
+    notes: "edi2zotero was first developed as part of db2bibtex v1.4.0."
