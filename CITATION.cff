@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "edi2zotero: keep a site's EDI data packages in Zotero as Dataset items"
 type: software
-version: 1.0.0
+version: 1.0.1
 date-released: "2026-12-17"
-license: MIT
+license: CC0-1.0
 repository-code: "https://github.com/AndrewsForestLTER/edi2zotero"
 doi: 10.5281/zenodo.25342964
 identifiers:

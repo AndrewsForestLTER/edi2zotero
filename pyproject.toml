@@ -4,17 +4,17 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "edi2zotero"
-version = "1.0.0"
+version = "1.0.1"
 description = "Keep a site's Environmental Data Initiative (EDI) data packages in Zotero as Dataset items, one per package on its newest revision"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "CC0-1.0" }
 authors = [{ name = "Adam Kennedy" }]
 requires-python = ">=3.9"
 dependencies = ["pyzotero>=1.5", "requests>=2.31", "openpyxl>=3.1"]
 keywords = ["EDI", "Zotero", "DataCite", "datasets", "LTER", "data citation"]
 classifiers = [
     "Programming Language :: Python :: 3",
-    "License :: OSI Approved :: MIT License",
+    "License :: CC0 1.0 Universal (CC0 1.0) Public Domain Dedication",
     "Operating System :: OS Independent",
     "Intended Audience :: Science/Research",
 ]

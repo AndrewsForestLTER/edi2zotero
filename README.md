@@ -192,4 +192,8 @@ LTER8 DEB-2025755.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+[CC0 1.0 Universal](LICENSE): dedicated to the public domain. You can copy,
+change and use it for any purpose, without asking. Citing it is still
+appreciated (see [Citation](#citation)).
+
+Versions up to and including 1.0.0 were released under the MIT License.

@@ -1,7 +1,7 @@
 {
   "title": "edi2zotero: keep a site's EDI data packages in Zotero as Dataset items",
   "upload_type": "software",
-  "license": "MIT",
+  "license": "cc0-1.0",
   "creators": [
     {
       "name": "Kennedy, Adam",
